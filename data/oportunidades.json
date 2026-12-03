@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-02T05:11:25.126733-03:00",
- "ultimo_intento": "2026-12-02T05:11:25.126733-03:00",
+ "ultimo_intento": "2026-12-03T09:49:33.921782-03:00",
  "total": 1054,
  "nuevos": 181,
  "estado_fuentes": {
@@ -14,13 +14,13 @@
    "ok": false,
    "cantidad": 0,
    "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
-   "segundos": 323
+   "segundos": 152
   },
   "Zonaprop": {
-   "ok": true,
-   "cantidad": 1199,
-   "error": "",
-   "segundos": 227
+   "ok": false,
+   "cantidad": 0,
+   "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
+   "segundos": 30
   }
  },
  "medianas": {
