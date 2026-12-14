@@ -1,26 +1,26 @@
 {
  "generado": "2026-12-12T23:12:05.705502-03:00",
- "ultimo_intento": "2026-12-12T23:12:05.705502-03:00",
+ "ultimo_intento": "2026-12-13T23:08:28.330011-03:00",
  "total": 67,
  "nuevos": 46,
  "estado_fuentes": {
   "MercadoLibre": {
-   "ok": true,
-   "cantidad": 48,
-   "error": "",
+   "ok": false,
+   "cantidad": 0,
+   "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
    "segundos": 91
   },
   "Argenprop": {
    "ok": false,
    "cantidad": 0,
    "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
-   "segundos": 329
+   "segundos": 148
   },
   "Zonaprop": {
-   "ok": true,
-   "cantidad": 30,
-   "error": "",
-   "segundos": 34
+   "ok": false,
+   "cantidad": 0,
+   "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
+   "segundos": 30
   }
  },
  "medianas": {
