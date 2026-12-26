@@ -1,6 +1,6 @@
 {
  "generado": "2026-12-24T14:24:20.660680-03:00",
- "ultimo_intento": "2026-12-25T14:20:06.319634-03:00",
+ "ultimo_intento": "2026-12-26T13:36:22.634373-03:00",
  "total": 31,
  "nuevos": 31,
  "estado_fuentes": {
@@ -8,13 +8,13 @@
    "ok": false,
    "cantidad": 0,
    "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
-   "segundos": 86
+   "segundos": 90
   },
   "Argenprop": {
    "ok": false,
    "cantidad": 0,
    "error": "Sin resultados (¿bloqueo o cambió el sitio?)",
-   "segundos": 333
+   "segundos": 334
   },
   "Zonaprop": {
    "ok": false,
